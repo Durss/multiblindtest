@@ -32,7 +32,8 @@
   "overrides": {
     "sockjs": {
       "uuid": "^11.1.1"
-    }
+    },
+    "websocket-driver": "^0.8.3"
   },
   "devDependencies": {
     "@types/body-parser": "^1.19.6",
